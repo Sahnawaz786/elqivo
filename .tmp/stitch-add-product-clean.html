@@ -1,0 +1,475 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Product — Rahul Textile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="85ad2eda5e56fa2f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#5E1700',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7C2D12',
+        'light-on-primary-container': '#FF9B7B',
+        'light-secondary': '#7C5715',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFCC7F',
+        'light-on-secondary-container': '#795512',
+        'light-tertiary': '#00334F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004B71',
+        'light-on-tertiary-container': '#85BBE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FDF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#F9DCD4',
+        'light-on-surface-variant': '#55423D',
+        'light-outline': '#89726C',
+        'light-outline-variant': '#DCC1B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#FFB59E',
+        'dark-primary': '#FFB59E',
+        'dark-on-primary': '#5E1700',
+        'dark-primary-container': '#7C2D12',
+        'dark-on-primary-container': '#FF9B7B',
+        'dark-secondary': '#F0BE72',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#674500',
+        'dark-on-secondary-container': '#E4B469',
+        'dark-tertiary': '#97CCF9',
+        'dark-on-tertiary': '#003450',
+        'dark-tertiary-container': '#004B71',
+        'dark-on-tertiary-container': '#85BBE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#55423D',
+        'dark-on-surface-variant': '#DCC1B9',
+        'dark-outline': '#A48B85',
+        'dark-outline-variant': '#55423D',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#9B4427',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Sticky Top Bar (Task Flow: back button, title, store identity) -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" onclick="window.location.href=&#39;../catalog/Catalog.html&#39;" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-tight">Add product</h1>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Rahul Textile</span>
+        </div>
+      </div>
+
+      <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant">
+        New item
+      </span>
+    </header>
+
+    <!-- Scrollable Form Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Section 1: Product Photos (Media-First) -->
+      <section aria-labelledby="photos-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="photos-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Product photos</h2>
+          <span id="photo-counter" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2/4 photos</span>
+        </div>
+
+        <div id="photo-strip" class="flex items-center gap-gutter-md overflow-x-auto no-scrollbar py-gutter-xs">
+          <!-- Photo 1 (Cover) -->
+          <div class="photo-item relative shrink-0 w-24 h-24 rounded-md overflow-hidden border border-light-primary bg-light-surface-container-lowest">
+            <img src="data:omitted" alt="Kanjivaram silk saree front view" class="w-full h-full object-cover" data-stitch-original-src="a5eec32aae41cca3===../../images/saree_kanjivaram_front.jpg">
+            <span data-design-text-token="label-sm" class="absolute bottom-1.5 left-1.5 px-1.5 py-0.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">
+              Cover
+            </span>
+            <button type="button" aria-label="Remove cover photo" onclick="removePhoto(this)" class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-light-inverse-surface text-light-inverse-on-surface inline-flex items-center justify-center hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <!-- Photo 2 (Detail) -->
+          <div class="photo-item relative shrink-0 w-24 h-24 rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+            <img src="data:omitted" alt="Gold zari border close-up" class="w-full h-full object-cover" data-stitch-original-src="39872e737f26e77a===../../images/saree_kanjivaram_detail.jpg">
+            <button type="button" aria-label="Remove detail photo" onclick="removePhoto(this)" class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-light-inverse-surface text-light-inverse-on-surface inline-flex items-center justify-center hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <!-- Add Photo Slot -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="triggerPhotoHint()" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();triggerPhotoHint();}" class="shrink-0 w-24 h-24 rounded-md bg-light-surface-container-low border border-dashed border-light-outline flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">add_a_photo</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Add photo</span>
+          </div>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          First photo is shown as the catalog cover. Tap to reorder or add up to 4.
+        </p>
+      </section>
+
+      <!-- Section 2: Brand Name & Product Name -->
+      <section aria-labelledby="details-heading" class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-lg">
+        <h2 id="details-heading" class="sr-only">Product details</h2>
+
+        <!-- Brand Name (Locked / Read-only) -->
+        <!-- COMPONENT: input-field-text -->
+        <div data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm w-full">
+          <div class="flex items-center justify-between gap-2">
+            <label for="brand-name-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Brand name</label>
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">lock</span>
+              Locked
+            </span>
+          </div>
+          <input id="brand-name-input" type="text" value="SILK MARK INDIA" readonly aria-readonly="true" tabindex="-1" class="w-full min-h-[48px] px-gutter-lg py-gutter-md rounded bg-light-surface-container border border-light-outline-variant font-body text-body-lg text-light-on-surface-variant cursor-not-allowed select-none">
+        </div>
+
+        <!-- Product Name Input -->
+        <!-- COMPONENT: input-field-text -->
+        <label data-component-id="input-field-text-2" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm w-full">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Product name</span>
+            <span id="name-counter" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">27/80</span>
+          </div>
+          <input id="product-name-input" type="text" maxlength="80" value="Terracotta Kanjivaram Saree" placeholder="e.g., Chanderi Cotton Kurta Set" oninput="updateFieldCounter(this, &#39;name-counter&#39;)" class="w-full min-h-[48px] px-gutter-lg py-gutter-md rounded bg-light-surface border border-light-outline-variant font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0 focus:outline-none transition-colors duration-state-change ease-state-change">
+        </label>
+
+        <!-- Color Quick-Pick Swatches + All Colors Sheet Trigger -->
+        <div class="flex flex-col gap-gutter-sm w-full">
+          <div class="flex items-center justify-between gap-2">
+            <span id="color-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Color</span>
+            <span class="inline-flex items-center gap-1.5 px-gutter-sm py-0.5 rounded-full bg-light-surface-container border border-light-outline-variant">
+              <span id="color-selected-swatch" class="w-3 h-3 rounded-full border border-light-outline-variant shrink-0" style="background-color: #B8543A;" aria-hidden="true"></span>
+              <span id="color-selected-name" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Terracotta</span>
+            </span>
+          </div>
+
+          <div id="color-quick-picks" class="flex items-center justify-between gap-gutter-xs pt-1" role="radiogroup" aria-labelledby="color-label">
+            <!-- Populated by JS with 7 quick-pick swatches + All button -->
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Feedback Toast (hidden by default) -->
+    <div id="status-toast" role="status" aria-live="polite" class="hidden fixed bottom-24 left-1/2 -translate-x-1/2 z-30 w-[calc(390px-32px)] px-gutter-lg py-gutter-md rounded-md bg-light-inverse-surface text-light-inverse-on-surface flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+        <span id="toast-message" data-design-text-token="body-md" class="font-body text-body-md">Product published to catalog</span>
+      </div>
+    </div>
+
+    <!-- Bottom Action Bar -->
+    <footer class="mt-auto bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-md grid grid-cols-1 items-center">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="showToast(&#39;Published to Rahul Textile&#39;)" class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:scale-[0.99]">
+        <span data-design-text-token="label-lg">Publish product</span>
+      </button>
+    </footer>
+
+    <!-- All Colors Bottom Sheet Modal (hidden by default) -->
+    <div id="color-sheet-modal" role="dialog" aria-modal="true" aria-labelledby="color-sheet-title" class="hidden fixed inset-0 z-40 flex items-end justify-center bg-light-on-surface/40">
+      <div class="w-full max-w-[390px] max-h-[75vh] bg-light-surface-container-lowest rounded-t-xl border-t border-light-outline-variant flex flex-col overflow-hidden">
+        <div class="px-page-margin pt-gutter-md pb-gutter-sm border-b border-light-outline-variant flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h3 id="color-sheet-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Select color</h3>
+            <button type="button" aria-label="Close color picker" onclick="closeColorSheet()" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input id="color-search-input" type="search" placeholder="Search color..." oninput="renderColorGrid(this.value)" class="w-full min-h-[40px] pl-9 pr-3 py-1.5 rounded bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0 focus:outline-none">
+          </div>
+        </div>
+        <div id="color-grid" class="flex-1 overflow-y-auto p-page-margin grid grid-cols-3 gap-gutter-sm">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const TEXTILE_COLORS = [
+      { name: 'Terracotta', swatch: '#B8543A' },
+      { name: 'Crimson Red', swatch: '#B91C1C' },
+      { name: 'Maroon', swatch: '#6E1D2A' },
+      { name: 'Haldi Gold', swatch: '#D4AF37' },
+      { name: 'Emerald Green', swatch: '#047857' },
+      { name: 'Royal Blue', swatch: '#1D4ED8' },
+      { name: 'Ivory', swatch: '#FFFFF0' },
+      { name: 'Rani Pink', swatch: '#D81B60' },
+      { name: 'Magenta', swatch: '#A21CAF' },
+      { name: 'Coral', swatch: '#F06449' },
+      { name: 'Peach', swatch: '#F6B89E' },
+      { name: 'Rust Orange', swatch: '#C2410C' },
+      { name: 'Mustard Yellow', swatch: '#CA8A04' },
+      { name: 'Bottle Green', swatch: '#14532D' },
+      { name: 'Mint Green', swatch: '#6EE7B7' },
+      { name: 'Sage Green', swatch: '#84A98C' },
+      { name: 'Navy Blue', swatch: '#1E3A5F' },
+      { name: 'Peacock Teal', swatch: '#0F766E' },
+      { name: 'Sky Blue', swatch: '#38BDF8' },
+      { name: 'Purple', swatch: '#6D28D9' },
+      { name: 'Plum', swatch: '#581C87' },
+      { name: 'Lavender', swatch: '#C4B5FD' },
+      { name: 'Off-White', swatch: '#F5F2EB' },
+      { name: 'Pure White', swatch: '#FFFFFF' },
+      { name: 'Beige', swatch: '#D6C7B2' },
+      { name: 'Cream', swatch: '#F3E5AB' },
+      { name: 'Copper', swatch: '#B87333' },
+      { name: 'Silver Grey', swatch: '#9CA3AF' },
+      { name: 'Charcoal Black', swatch: '#1F2937' },
+      { name: 'Multi-color', swatch: 'conic-gradient(#C83E3B, #E0B238, #1A8754, #2B4C8C, #8E3A59, #C83E3B)' }
+    ];
+
+    let selectedColor = TEXTILE_COLORS[0].name;
+
+    function getSwatchStyle(swatch) {
+      return swatch.startsWith('conic-gradient')
+        ? 'background: ' + swatch + ';'
+        : 'background-color: ' + swatch + ';';
+    }
+
+    function renderQuickPicks() {
+      const container = document.getElementById('color-quick-picks');
+      if (!container) return;
+      const topSeven = TEXTILE_COLORS.slice(0, 7);
+      const swatchButtons = topSeven.map((c) => {
+        const isSelected = c.name === selectedColor;
+        return `
+          <button
+            type="button"
+            role="radio"
+            aria-checked="${isSelected}"
+            aria-label="${c.name}"
+            title="${c.name}"
+            onclick="selectColor('${c.name}', '${c.swatch}')"
+            class="w-7 h-7 rounded-full border border-light-outline-variant shrink-0 transition-transform duration-state-change focus:outline-none ${isSelected ? 'ring-2 ring-light-primary ring-offset-2 scale-105' : 'hover:scale-105'}"
+            style="${getSwatchStyle(c.swatch)}"
+          ></button>
+        `;
+      }).join('');
+
+      const allBtn = `
+        <button
+          type="button"
+          onclick="openColorSheet()"
+          aria-label="Browse all 30 colors"
+          class="h-7 px-2.5 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface inline-flex items-center gap-1 shrink-0 hover:bg-light-surface-container-high transition-colors duration-state-change"
+        >
+          <span>All</span>
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">palette</span>
+        </button>
+      `;
+
+      container.innerHTML = swatchButtons + allBtn;
+    }
+
+    function renderColorGrid(query = '') {
+      const grid = document.getElementById('color-grid');
+      if (!grid) return;
+      const q = query.trim().toLowerCase();
+      const filtered = q
+        ? TEXTILE_COLORS.filter((c) => c.name.toLowerCase().includes(q))
+        : TEXTILE_COLORS;
+
+      grid.innerHTML = filtered.map((c) => {
+        const isSelected = c.name === selectedColor;
+        return `
+          <button
+            type="button"
+            onclick="selectColor('${c.name}', '${c.swatch}'); closeColorSheet();"
+            class="p-gutter-sm rounded-md border flex flex-col items-center gap-1.5 text-center transition-colors duration-state-change ${isSelected ? 'border-light-primary bg-light-surface-container' : 'border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low'}"
+          >
+            <span class="w-7 h-7 rounded-full border border-light-outline-variant shrink-0" style="${getSwatchStyle(c.swatch)}" aria-hidden="true"></span>
+            <span class="font-body text-body-sm text-light-on-surface leading-tight">${c.name}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function openColorSheet() {
+      const modal = document.getElementById('color-sheet-modal');
+      const search = document.getElementById('color-search-input');
+      if (search) search.value = '';
+      renderColorGrid('');
+      modal.classList.remove('hidden');
+    }
+
+    function closeColorSheet() {
+      document.getElementById('color-sheet-modal').classList.add('hidden');
+    }
+
+    function selectColor(name, swatch) {
+      selectedColor = name;
+      document.getElementById('color-selected-name').textContent = name;
+      const swatchEl = document.getElementById('color-selected-swatch');
+      if (swatch.startsWith('conic-gradient')) {
+        swatchEl.style.background = swatch;
+      } else {
+        swatchEl.style.background = '';
+        swatchEl.style.backgroundColor = swatch;
+      }
+      renderQuickPicks();
+      renderColorGrid(document.getElementById('color-search-input')?.value || '');
+    }
+
+    document.getElementById('color-sheet-modal')?.addEventListener('click', (e) => {
+      if (e.target.id === 'color-sheet-modal') closeColorSheet();
+    });
+
+    renderQuickPicks();
+    renderColorGrid('');
+
+    function updateFieldCounter(input, counterId) {
+      const counter = document.getElementById(counterId);
+      if (counter) counter.textContent = input.value.length + '/80';
+    }
+
+    function removePhoto(btn) {
+      const item = btn.closest('.photo-item');
+      if (item) item.remove();
+      const count = document.querySelectorAll('#photo-strip .photo-item').length;
+      document.getElementById('photo-counter').textContent = count + '/4 photos';
+    }
+
+    function triggerPhotoHint() {
+      showToast('Camera & gallery picker ready');
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('status-toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        if (msg.startsWith('Published')) {
+          window.location.href = '../catalog/Catalog.html';
+        }
+      }, 900);
+    }
+  </script>
+
+
+</body></html>

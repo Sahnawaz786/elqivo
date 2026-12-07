@@ -31,7 +31,16 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
+!.env.example
 .env*.local
+
+# local SQLite (dev)
+server/prisma/dev.db
+server/prisma/dev.db-journal
+*.db
+*.db-journal
 
 # typescript
 *.tsbuildinfo

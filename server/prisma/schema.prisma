@@ -1,0 +1,42 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+// ponytail: local SQLite until Contabo Postgres is reachable; swap provider back to postgresql + DATABASE_URL
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  OWNER
+  ADMIN
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  shopName     String?
+  role         Role      @default(OWNER)
+  products     Product[]
+  createdAt    DateTime  @default(now())
+}
+
+model Product {
+  id            String   @id @default(cuid())
+  ownerId       String
+  owner         User     @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  name          String
+  clothType     String?
+  categoryLabel String?
+  description   String?
+  availability  String   @default("In stock")
+  imageUrls     Json
+  publicSlug    String   @unique
+  qrCode        String   @unique
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@index([ownerId])
+}

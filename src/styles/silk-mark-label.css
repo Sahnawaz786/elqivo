@@ -1,0 +1,53 @@
+/* Upright Silk Mark SVG format — photograph template + dynamic QR/serial. */
+
+:root {
+  --label-width: 570.5;
+  --label-height: 1250;
+}
+
+.label {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #e3e8ee;
+}
+
+.label-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+}
+
+.qr-code {
+  position: absolute;
+  top: 66.5%;
+  left: 8%;
+  width: 70%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  display: block;
+}
+
+.serial {
+  position: absolute;
+  top: 71%;
+  left: 76%;
+  width: 22%;
+  height: 24%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #090d0c;
+  font-family: 'Inter', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  transform: rotate(-90deg);
+  transform-origin: center center;
+}

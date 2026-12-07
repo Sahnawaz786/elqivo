@@ -1,0 +1,601 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalog — Rahul Textile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="85ad2eda5e56fa2f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#5E1700',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7C2D12',
+        'light-on-primary-container': '#FF9B7B',
+        'light-secondary': '#7C5715',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFCC7F',
+        'light-on-secondary-container': '#795512',
+        'light-tertiary': '#00334F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004B71',
+        'light-on-tertiary-container': '#85BBE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FDF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#F9DCD4',
+        'light-on-surface-variant': '#55423D',
+        'light-outline': '#89726C',
+        'light-outline-variant': '#DCC1B9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#FFB59E',
+        'dark-primary': '#FFB59E',
+        'dark-on-primary': '#5E1700',
+        'dark-primary-container': '#7C2D12',
+        'dark-on-primary-container': '#FF9B7B',
+        'dark-secondary': '#F0BE72',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#674500',
+        'dark-on-secondary-container': '#E4B469',
+        'dark-tertiary': '#97CCF9',
+        'dark-on-tertiary': '#003450',
+        'dark-tertiary-container': '#004B71',
+        'dark-on-tertiary-container': '#85BBE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#55423D',
+        'dark-on-surface-variant': '#DCC1B9',
+        'dark-outline': '#A48B85',
+        'dark-outline-variant': '#55423D',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#9B4427',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col">
+
+    <!-- Sticky Store Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span>
+        </div>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-tight">
+            Rahul Textile
+          </h1>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Store catalog
+          </span>
+        </div>
+      </div>
+
+      <!-- Primary Add Action -->
+      <!-- COMPONENT: button-with-icon -->
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="window.location.href=&#39;../add-product/AddProduct.html&#39;" class="inline-flex items-center justify-center gap-1.5 min-h-10 px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+        <span data-design-text-token="label-md">Add product</span>
+      </button>
+    </header>
+
+    <!-- Main Catalog Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Search Control -->
+      <section aria-label="Search catalog" class="flex flex-col gap-gutter-md">
+        <!-- Search Input -->
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="search" class="relative flex items-center w-full">
+          <span class="sr-only">Search products</span>
+          <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-gutter-md pointer-events-none">search</span>
+          <input id="catalog-search" type="search" placeholder="Search sarees, fabrics..." oninput="filterCatalog()" class="w-full min-h-12 pl-10 pr-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0 focus:outline-none transition-colors duration-state-change ease-state-change">
+        </label>
+      </section>
+
+      <!-- Catalog Count, Select All & View Toggle Row -->
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-baseline gap-gutter-sm min-w-0">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+            Listed items
+          </h2>
+          <span id="catalog-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+            4 products
+          </span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <button id="select-all-btn" type="button" aria-pressed="false" onclick="toggleSelectAll()" class="inline-flex items-center gap-1 h-9 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">done_all</span>
+            <span id="select-all-label" data-design-text-token="label-sm">Select all</span>
+          </button>
+
+          <div class="inline-flex items-center p-0.5 rounded bg-light-surface-container-lowest border border-light-outline-variant" role="group" aria-label="View layout">
+            <button id="view-list-btn" type="button" aria-label="List view" aria-pressed="false" onclick="setViewMode(&#39;list&#39;)" class="w-8 h-8 rounded-sm inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_list</span>
+            </button>
+            <button id="view-grid-btn" type="button" aria-label="Grid view" aria-pressed="true" onclick="setViewMode(&#39;grid&#39;)" class="w-8 h-8 rounded-sm inline-flex items-center justify-center bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Grid / List -->
+      <section aria-label="Product catalog" id="catalog-grid" class="grid grid-cols-2 gap-gutter-lg items-stretch">
+
+        <!-- Product 1 -->
+        <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="Silk" data-name="SILK MARK INDIA" data-img="../../images/saree_kanjivaram_front.jpg" data-selected="false" class="product-card relative h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change">
+          <div class="product-thumb relative aspect-square w-full bg-light-surface-container-low overflow-hidden">
+            <img src="data:omitted" alt="SILK MARK INDIA terracotta and gold zari saree" class="w-full h-full object-cover" data-stitch-original-src="a5eec32aae41cca3===../../images/saree_kanjivaram_front.jpg">
+            <button type="button" aria-label="Select SILK MARK INDIA" aria-pressed="false" onclick="toggleSelect(this, event)" class="select-box absolute top-gutter-sm right-gutter-sm w-6 h-6 rounded bg-light-surface-container-lowest/85 backdrop-blur-sm border border-light-on-surface/35 text-light-on-primary inline-flex items-center justify-center shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest">
+              <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">check</span>
+            </button>
+          </div>
+          <div class="product-body p-gutter-md flex-1 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">
+              Silk
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-balance leading-snug">
+              SILK MARK INDIA
+            </h3>
+          </div>
+          <span class="product-chevron hidden material-symbols-outlined text-[20px] text-light-on-surface-variant pr-gutter-md shrink-0" aria-hidden="true">chevron_right</span>
+        </article>
+
+        <!-- Product 2 -->
+        <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="Cotton" data-name="Chanderi Cotton Set" data-img="../../images/catalog_chanderi_cotton.jpg" data-selected="false" class="product-card relative h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change">
+          <div class="product-thumb relative aspect-square w-full bg-light-surface-container-low overflow-hidden">
+            <img src="data:omitted" alt="Chanderi Cotton Set folded fabric" class="w-full h-full object-cover" data-stitch-original-src="6db504adadad9b09===../../images/catalog_chanderi_cotton.jpg">
+            <button type="button" aria-label="Select Chanderi Cotton Set" aria-pressed="false" onclick="toggleSelect(this, event)" class="select-box absolute top-gutter-sm right-gutter-sm w-6 h-6 rounded bg-light-surface-container-lowest/85 backdrop-blur-sm border border-light-on-surface/35 text-light-on-primary inline-flex items-center justify-center shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest">
+              <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">check</span>
+            </button>
+          </div>
+          <div class="product-body p-gutter-md flex-1 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">
+              Cotton
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-balance leading-snug">
+              Chanderi Cotton Set
+            </h3>
+          </div>
+          <span class="product-chevron hidden material-symbols-outlined text-[20px] text-light-on-surface-variant pr-gutter-md shrink-0" aria-hidden="true">chevron_right</span>
+        </article>
+
+        <!-- Product 3 -->
+        <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="Linen" data-name="Pure Linen Yardage" data-img="../../images/catalog_linen_fabric.jpg" data-selected="false" class="product-card relative h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change">
+          <div class="product-thumb relative aspect-square w-full bg-light-surface-container-low overflow-hidden">
+            <img src="data:omitted" alt="Pure Linen Yardage rolled fabric bolts" class="w-full h-full object-cover" data-stitch-original-src="5100fcb61866d0f1===../../images/catalog_linen_fabric.jpg">
+            <button type="button" aria-label="Select Pure Linen Yardage" aria-pressed="false" onclick="toggleSelect(this, event)" class="select-box absolute top-gutter-sm right-gutter-sm w-6 h-6 rounded bg-light-surface-container-lowest/85 backdrop-blur-sm border border-light-on-surface/35 text-light-on-primary inline-flex items-center justify-center shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest">
+              <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">check</span>
+            </button>
+          </div>
+          <div class="product-body p-gutter-md flex-1 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">
+              Linen
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-balance leading-snug">
+              Pure Linen Yardage
+            </h3>
+          </div>
+          <span class="product-chevron hidden material-symbols-outlined text-[20px] text-light-on-surface-variant pr-gutter-md shrink-0" aria-hidden="true">chevron_right</span>
+        </article>
+
+        <!-- Product 4 -->
+        <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="Georgette" data-name="Banarasi Georgette" data-img="../../images/catalog_banarasi_georgette.jpg" data-selected="false" class="product-card relative h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change">
+          <div class="product-thumb relative aspect-square w-full bg-light-surface-container-low overflow-hidden">
+            <img src="data:omitted" alt="Banarasi Georgette saree with gold motifs" class="w-full h-full object-cover" data-stitch-original-src="4a4abaa1cd1fb835===../../images/catalog_banarasi_georgette.jpg">
+            <button type="button" aria-label="Select Banarasi Georgette" aria-pressed="false" onclick="toggleSelect(this, event)" class="select-box absolute top-gutter-sm right-gutter-sm w-6 h-6 rounded bg-light-surface-container-lowest/85 backdrop-blur-sm border border-light-on-surface/35 text-light-on-primary inline-flex items-center justify-center shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest">
+              <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">check</span>
+            </button>
+          </div>
+          <div class="product-body p-gutter-md flex-1 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">
+              Georgette
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-balance leading-snug">
+              Banarasi Georgette
+            </h3>
+          </div>
+          <span class="product-chevron hidden material-symbols-outlined text-[20px] text-light-on-surface-variant pr-gutter-md shrink-0" aria-hidden="true">chevron_right</span>
+        </article>
+
+      </section>
+
+      <!-- Empty Search State (hidden unless 0 matches) -->
+      <div id="catalog-empty" class="hidden py-section px-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant text-center flex flex-col items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">inventory_2</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">No matching products</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Try another cloth type or clear your search.</p>
+      </div>
+
+    </main>
+
+    <!-- Sticky Download PDF Footer -->
+    <footer class="sticky bottom-0 z-20 bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-md flex items-center gap-gutter-sm">
+      <button id="catalog-clear-btn" type="button" onclick="clearSelection()" class="hidden min-h-12 px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change shrink-0">
+        Clear
+      </button>
+      <button id="catalog-download-btn" type="button" onclick="downloadSelectedPdf()" class="flex-1 min-h-12 px-gutter-lg py-gutter-md rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">picture_as_pdf</span>
+        <span id="catalog-download-label" data-design-text-token="label-lg">Download PDF</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <!-- PDF Download Sheet -->
+  <div id="pdf-sheet" class="hidden fixed inset-0 z-40 bg-light-inverse-surface/60 flex items-end justify-center p-page-margin">
+    <div class="w-full max-w-[358px] rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">picture_as_pdf</span>
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Catalog PDF ready</h3>
+        </div>
+        <button type="button" aria-label="Close PDF sheet" onclick="closePdfSheet()" class="w-8 h-8 rounded-sm inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <p id="pdf-sheet-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+        Rahul Textile — Selected items
+      </p>
+
+      <div id="pdf-sheet-list" class="flex flex-col gap-gutter-sm max-h-60 overflow-y-auto"></div>
+
+      <button type="button" onclick="closePdfSheet()" class="w-full min-h-12 px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+        Done
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="catalog-toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-gutter-lg py-gutter-sm rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md whitespace-nowrap">
+    PDF downloaded
+  </div>
+
+  <script>
+    let activeFilter = 'All';
+    let viewMode = 'grid';
+    let toastTimer = null;
+
+    function showCatalogToast(msg) {
+      const toast = document.getElementById('catalog-toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 2000);
+    }
+
+    function toggleSelect(btn, event) {
+      if (event) event.stopPropagation();
+      const card = btn.closest('.product-card');
+      const isSelected = card.getAttribute('data-selected') === 'true';
+      const next = !isSelected;
+      card.setAttribute('data-selected', String(next));
+      btn.setAttribute('aria-pressed', String(next));
+
+      const checkIcon = btn.querySelector('.material-symbols-outlined');
+      if (checkIcon) checkIcon.classList.toggle('hidden', !next);
+
+      const isList = viewMode === 'list';
+      btn.className = `select-box ${isList ? 'top-1.5 left-1.5 w-5 h-5' : 'top-gutter-sm right-gutter-sm w-6 h-6'} absolute rounded border inline-flex items-center justify-center shadow-sm transition-colors duration-state-change ease-state-change ${
+        next
+          ? 'bg-light-primary border-light-primary text-light-on-primary'
+          : 'bg-light-surface-container-lowest/85 backdrop-blur-sm border-light-on-surface/35 text-light-on-primary hover:bg-light-surface-container-lowest'
+      }`;
+
+      card.classList.toggle('border-light-primary', next);
+      card.classList.toggle('border-light-outline-variant', !next);
+      updateDownloadBar();
+    }
+
+    function clearSelection() {
+      const isList = viewMode === 'list';
+      document.querySelectorAll('.product-card').forEach((card) => {
+        card.setAttribute('data-selected', 'false');
+        card.classList.remove('border-light-primary');
+        card.classList.add('border-light-outline-variant');
+        const btn = card.querySelector('.select-box');
+        if (btn) {
+          btn.setAttribute('aria-pressed', 'false');
+          btn.className = `select-box ${isList ? 'top-1.5 left-1.5 w-5 h-5' : 'top-gutter-sm right-gutter-sm w-6 h-6'} absolute rounded border bg-light-surface-container-lowest/85 backdrop-blur-sm border-light-on-surface/35 text-light-on-primary inline-flex items-center justify-center shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest`;
+          const checkIcon = btn.querySelector('.material-symbols-outlined');
+          if (checkIcon) checkIcon.classList.add('hidden');
+        }
+      });
+      updateDownloadBar();
+    }
+
+    function toggleSelectAll() {
+      const visibleCards = Array.from(document.querySelectorAll('.product-card:not(.hidden)'));
+      if (visibleCards.length === 0) return;
+      const allSelected = visibleCards.every((c) => c.getAttribute('data-selected') === 'true');
+      const next = !allSelected;
+      const isList = viewMode === 'list';
+
+      visibleCards.forEach((card) => {
+        card.setAttribute('data-selected', String(next));
+        card.classList.toggle('border-light-primary', next);
+        card.classList.toggle('border-light-outline-variant', !next);
+        const btn = card.querySelector('.select-box');
+        if (btn) {
+          btn.setAttribute('aria-pressed', String(next));
+          btn.className = `select-box ${isList ? 'top-1.5 left-1.5 w-5 h-5' : 'top-gutter-sm right-gutter-sm w-6 h-6'} absolute rounded border inline-flex items-center justify-center shadow-sm transition-colors duration-state-change ease-state-change ${
+            next
+              ? 'bg-light-primary border-light-primary text-light-on-primary'
+              : 'bg-light-surface-container-lowest/85 backdrop-blur-sm border-light-on-surface/35 text-light-on-primary hover:bg-light-surface-container-lowest'
+          }`;
+          const checkIcon = btn.querySelector('.material-symbols-outlined');
+          if (checkIcon) checkIcon.classList.toggle('hidden', !next);
+        }
+      });
+      updateDownloadBar();
+    }
+
+    function updateDownloadBar() {
+      const selectedCards = document.querySelectorAll('.product-card[data-selected="true"]');
+      const visibleCards = document.querySelectorAll('.product-card:not(.hidden)');
+      const count = selectedCards.length;
+      const allVisibleSelected = visibleCards.length > 0 && Array.from(visibleCards).every((c) => c.getAttribute('data-selected') === 'true');
+      const btn = document.getElementById('catalog-download-btn');
+      const label = document.getElementById('catalog-download-label');
+      const clearBtn = document.getElementById('catalog-clear-btn');
+      const selectAllBtn = document.getElementById('select-all-btn');
+      const selectAllLabel = document.getElementById('select-all-label');
+
+      if (selectAllBtn && selectAllLabel) {
+        selectAllBtn.setAttribute('aria-pressed', String(allVisibleSelected));
+        selectAllLabel.textContent = allVisibleSelected ? 'Deselect all' : 'Select all';
+        selectAllBtn.className = allVisibleSelected
+          ? 'inline-flex items-center gap-1 h-9 px-gutter-sm rounded bg-light-primary border border-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+          : 'inline-flex items-center gap-1 h-9 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+      }
+
+      if (count > 0) {
+        clearBtn.classList.remove('hidden');
+        btn.className = 'flex-1 min-h-12 px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary border border-light-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change';
+        label.textContent = `Download PDF (${count})`;
+      } else {
+        clearBtn.classList.add('hidden');
+        btn.className = 'flex-1 min-h-12 px-gutter-lg py-gutter-md rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+        label.textContent = 'Download PDF';
+      }
+    }
+
+    function downloadSelectedPdf() {
+      const selectedCards = Array.from(document.querySelectorAll('.product-card[data-selected="true"]'));
+      if (selectedCards.length === 0) {
+        showCatalogToast('Select items to download PDF');
+        return;
+      }
+      document.getElementById('pdf-sheet-subtitle').textContent =
+        `Rahul Textile — ${selectedCards.length} ${selectedCards.length === 1 ? 'item' : 'items'} packaged into catalog PDF`;
+      document.getElementById('pdf-sheet-list').innerHTML = selectedCards.map((card) => {
+        const name = card.getAttribute('data-name');
+        const category = card.getAttribute('data-category');
+        const imgEl = card.querySelector('.product-thumb img');
+        const img = imgEl ? imgEl.src : card.getAttribute('data-img');
+        return `
+          <div class="flex items-center gap-gutter-md p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">
+            <img src="${img}" alt="${name}" class="w-12 h-12 rounded-sm object-cover shrink-0">
+            <div class="flex-1 min-w-0 flex flex-col">
+              <span class="font-label text-label-sm text-light-secondary">${category}</span>
+              <span class="font-title text-title-md text-light-on-surface truncate">${name}</span>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">check_circle</span>
+          </div>
+        `;
+      }).join('');
+      document.getElementById('pdf-sheet').classList.remove('hidden');
+    }
+
+    function closePdfSheet() {
+      document.getElementById('pdf-sheet').classList.add('hidden');
+      showCatalogToast('PDF downloaded');
+    }
+
+    function setViewMode(mode) {
+      viewMode = mode;
+      const grid = document.getElementById('catalog-grid');
+      const gridBtn = document.getElementById('view-grid-btn');
+      const listBtn = document.getElementById('view-list-btn');
+      const isList = mode === 'list';
+
+      grid.className = isList
+        ? 'flex flex-col gap-gutter-md'
+        : 'grid grid-cols-2 gap-gutter-lg items-stretch';
+
+      gridBtn.setAttribute('aria-pressed', String(!isList));
+      listBtn.setAttribute('aria-pressed', String(isList));
+
+      gridBtn.className = !isList
+        ? 'w-8 h-8 rounded-sm inline-flex items-center justify-center bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'w-8 h-8 rounded-sm inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+
+      listBtn.className = isList
+        ? 'w-8 h-8 rounded-sm inline-flex items-center justify-center bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+        : 'w-8 h-8 rounded-sm inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+
+      document.querySelectorAll('.product-card').forEach((card) => {
+        const wasHidden = card.classList.contains('hidden');
+        const isSelected = card.getAttribute('data-selected') === 'true';
+        const borderClass = isSelected ? 'border-light-primary' : 'border-light-outline-variant';
+
+        card.className = isList
+          ? `product-card relative rounded-md bg-light-surface-container-lowest border ${borderClass} overflow-hidden flex flex-row items-center transition-colors duration-state-change ease-state-change`
+          : `product-card relative h-full rounded-md bg-light-surface-container-lowest border ${borderClass} overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change`;
+        if (wasHidden) card.classList.add('hidden');
+
+        const thumb = card.querySelector('.product-thumb');
+        if (thumb) {
+          thumb.className = isList
+            ? 'product-thumb relative w-20 h-20 shrink-0 bg-light-surface-container-low overflow-hidden'
+            : 'product-thumb relative aspect-square w-full bg-light-surface-container-low overflow-hidden';
+        }
+
+        const box = card.querySelector('.select-box');
+        if (box) {
+          box.className = `select-box ${isList ? 'top-1.5 left-1.5 w-5 h-5' : 'top-gutter-sm right-gutter-sm w-6 h-6'} absolute rounded border inline-flex items-center justify-center shadow-sm transition-colors duration-state-change ease-state-change ${
+            isSelected
+              ? 'bg-light-primary border-light-primary text-light-on-primary'
+              : 'bg-light-surface-container-lowest/85 backdrop-blur-sm border-light-on-surface/35 text-light-on-primary hover:bg-light-surface-container-lowest'
+          }`;
+        }
+
+        const body = card.querySelector('.product-body');
+        if (body) {
+          body.className = isList
+            ? 'product-body px-gutter-md py-gutter-sm flex-1 min-w-0 flex flex-col justify-center gap-gutter-xs'
+            : 'product-body p-gutter-md flex-1 flex flex-col gap-gutter-xs';
+        }
+
+        const chevron = card.querySelector('.product-chevron');
+        if (chevron) {
+          chevron.classList.toggle('hidden', !isList);
+        }
+      });
+    }
+
+    function filterCatalog() {
+      const query = document.getElementById('catalog-search').value.trim().toLowerCase();
+      const cards = document.querySelectorAll('.product-card');
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const name = card.getAttribute('data-name').toLowerCase();
+        const category = card.getAttribute('data-category');
+        const matchesSearch = !query || name.includes(query) || category.toLowerCase().includes(query);
+
+        if (matchesSearch) {
+          card.classList.remove('hidden');
+          visibleCount += 1;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      document.getElementById('catalog-count').textContent = visibleCount + (visibleCount === 1 ? ' product' : ' products');
+      document.getElementById('catalog-empty').classList.toggle('hidden', visibleCount > 0);
+      updateDownloadBar();
+    }
+
+    document.querySelectorAll('.product-card').forEach((card) => {
+      card.style.cursor = 'pointer';
+      card.addEventListener('click', (event) => {
+        if (event.target.closest('.select-box')) return;
+        const name = encodeURIComponent(card.getAttribute('data-name') || '');
+        window.location.href = '../product-detail/ProductDetail.html?product=' + name;
+      });
+    });
+  </script>
+
+
+</body></html>
