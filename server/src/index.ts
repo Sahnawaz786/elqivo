@@ -1,3 +1,5 @@
+import { networkInterfaces } from 'node:os';
+
 import { serve } from '@hono/node-server';
 import { Hono } from 'hono';
 import { cors } from 'hono/cors';
@@ -362,6 +364,20 @@ function escapeHtml(value: string) {
     .replaceAll('"', '&quot;');
 }
 
+function lanIpv4() {
+  for (const entries of Object.values(networkInterfaces())) {
+    for (const net of entries ?? []) {
+      const v4 = net.family === 'IPv4' || net.family === 4;
+      if (v4 && !net.internal) return net.address;
+    }
+  }
+  return null;
+}
+
 serve({ fetch: app.fetch, port: env.PORT, hostname: '0.0.0.0' }, (info) => {
-  console.log(`ELQIVO API on http://0.0.0.0:${info.port} (LAN: http://192.168.1.11:${info.port})`);
+  const lan = lanIpv4();
+  console.log(
+    `ELQIVO API on http://0.0.0.0:${info.port}` +
+      (lan ? ` (LAN: http://${lan}:${info.port})` : ''),
+  );
 });

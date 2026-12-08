@@ -8,39 +8,48 @@ function isLanIp(host: string) {
 }
 
 function hostFromExpo(): string | null {
+  const legacy = Constants as typeof Constants & {
+    manifest2?: { extra?: { expoClient?: { hostUri?: string } } };
+    manifest?: { debuggerHost?: string };
+  };
   const hostUri =
     Constants.expoConfig?.hostUri ??
+    legacy.manifest2?.extra?.expoClient?.hostUri ??
+    legacy.manifest?.debuggerHost ??
     Constants.experienceUrl?.replace(/^[a-z]+:\/\//, '') ??
     null;
   if (!hostUri) return null;
-  const host = hostUri.split(':')[0];
+  const host = String(hostUri).split(':')[0];
   // Tunnel hosts (*.exp.direct) are not your API — only use real LAN IPs
   if (!host || !isLanIp(host)) return null;
   return host;
 }
 
-function defaultApiUrl() {
-  const lan = hostFromExpo();
-  if (lan) return `http://${lan}:3001`;
-  // Android emulator reaches host machine via 10.0.2.2
-  if (Platform.OS === 'android') return 'http://10.0.2.2:3001';
-  return 'http://localhost:3001';
+function envApiUrl() {
+  return process.env.EXPO_PUBLIC_API_URL?.replace(/\/$/, '').trim() || null;
 }
 
+/**
+ * Resolve API base URL for the current device.
+ * Prefer Expo's live LAN host so phone login keeps working when the PC Wi‑Fi IP changes.
+ */
 export function apiBaseUrl() {
-  const fromEnv = process.env.EXPO_PUBLIC_API_URL?.replace(/\/$/, '').trim();
-  const envIsLan = !!fromEnv && isLanIp(fromEnv.replace(/^https?:\/\//, '').split(':')[0] ?? '');
+  const liveLan = hostFromExpo();
+  if (liveLan) return `http://${liveLan}:3001`;
 
-  // Prefer explicit LAN URL from .env (most reliable on phones)
-  if (envIsLan && fromEnv) return fromEnv.replace(/\/$/, '');
-
-  if (Platform.OS !== 'web') {
-    const lan = hostFromExpo();
-    if (lan) return `http://${lan}:3001`;
-    if (Platform.OS === 'android') return 'http://10.0.2.2:3001';
+  const fromEnv = envApiUrl();
+  if (fromEnv) {
+    const host = fromEnv.replace(/^https?:\/\//, '').split(':')[0] ?? '';
+    // On a physical phone, localhost/127 points at the phone itself — ignore those.
+    if (Platform.OS !== 'web' && (host === 'localhost' || host === '127.0.0.1')) {
+      // fall through
+    } else {
+      return fromEnv;
+    }
   }
 
-  return fromEnv?.replace(/\/$/, '') || defaultApiUrl();
+  if (Platform.OS === 'android') return 'http://10.0.2.2:3001';
+  return 'http://localhost:3001';
 }
 
 export class ApiError extends Error {
